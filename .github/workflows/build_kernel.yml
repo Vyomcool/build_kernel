@@ -194,7 +194,7 @@ jobs:
         mkdir kernel
         cd kernel
 
-        wget -O manifest.xml https://ci.android.com/builds/submitted/16385437/kernel_aarch64/latest/raw/manifest_16385437.xml
+        wget -O manifest.xml https://ci.android.com/builds/submitted/16614533/kernel_aarch64/latest/raw/manifest_16614533.xml
         repo init -u https://android.googlesource.com/kernel/manifest --depth=1
         mv manifest.xml .repo/manifests/
         repo init -m manifest.xml --depth=1
@@ -205,7 +205,7 @@ jobs:
         mkdir magiskboot
         cp magisk_tmp/lib/x86_64/libmagiskboot.so magiskboot/magiskboot
         rm -rf magisk.zip magisk_tmp
-        wget -qO magiskboot/boot.img "https://github.com/Vyomcool/boot.img/releases/download/shiba-cp4a.261105.040.a1/boot.img"
+        wget -qO magiskboot/boot.img "https://github.com/Vyomcool/boot.img/releases/download/shiba-cp4a.261205.008.b2/boot.img"
 
         curl -fsSL "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s main
 
